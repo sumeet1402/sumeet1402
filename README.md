@@ -50,9 +50,12 @@ I enjoy exploring data, building machine learning models and developing applicat
   <img title="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
   <img title="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
   <img title="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-      <img title="Jupyter Notebook" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+  <img title="Jupyter Notebook" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
   <img title="Mobile Application Development" src="https://img.shields.io/badge/Mobile_App_Development-3DDC84?style=flat-square&logo=android&logoColor=white" />
   <img title="Generative AI" src="https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img title="Google Gemini" src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+  <img title="Flask" src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+  <img title="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
   <img title="Prompt Engineering" src="https://img.shields.io/badge/Prompt_Engineering-7B61FF?style=flat-square&logo=probot&logoColor=white" />
   <img title="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
   <img title="Databricks" src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" />
@@ -63,6 +66,7 @@ I enjoy exploring data, building machine learning models and developing applicat
   <img title="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
   <img title="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" />
   <img title="Seaborn" src="https://img.shields.io/badge/Seaborn-76B7B2?style=flat-square&logo=python&logoColor=white" />
+  <img title="Render" src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white" />
 </p>
 
 ---
@@ -75,6 +79,32 @@ I enjoy exploring data, building machine learning models and developing applicat
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+<h3 align="center">Recipe Studio</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Generative_AI-Gemini-8E75B2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Flask-Python-000000?style=flat-square" />
+</p>
+
+An AI-powered recipe generator that transforms everyday ingredients into personalised recipes.
+
+- Google Gemini API integration
+- Custom dietary preferences and servings
+- SQLite-based favourites and recipe history
+- Unsplash food image integration
+
+<p align="center">
+  <a href="https://custom-recipe-generator-4q73.onrender.com/">
+    <img src="https://img.shields.io/badge/Try_Live_App-2E7D32?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/sumeet1402/custom-recipe-generator">
+    <img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+</td>
 <td width="50%" valign="top">
 
 <h3 align="center">Herbal Plant Classifier</h3>
@@ -98,6 +128,8 @@ An image classification application that identifies 40 herbal plant categories u
 </p>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <h3 align="center">Titanic — End-to-End ML Pipeline</h3>
@@ -121,8 +153,6 @@ An end-to-end machine learning project exploring the complete model development 
 </p>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <h3 align="center">Uber Trip Analysis & Fare Prediction</h3>
@@ -141,29 +171,6 @@ A data analysis and fare prediction project using Uber trip data.
 
 <p align="center">
   <a href="https://github.com/sumeet1402/Uber-Trip_data_analysis">
-    <img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">SQL Problem Solving</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Problem_Solving-8A2BE2?style=flat-square" />
-</p>
-
-A collection of SQL practice problems and solutions focused on improving analytical thinking.
-
-- Joins and subqueries
-- CTEs and window functions
-- Aggregations and filtering
-- Query optimization practice
-
-<p align="center">
-  <a href="https://github.com/sumeet1402/leetcode-sql">
     <img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
