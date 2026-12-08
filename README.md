@@ -122,6 +122,9 @@ An image classification application that identifies 40 herbal plant categories u
 - GitHub Actions automation
 
 <p align="center">
+  <a href="https://herbal-plant-classifier-with-info-3n3ctc67frpfzijooubveq.streamlit.app/">
+    <img src="https://img.shields.io/badge/Try_Live_App-2E7D32?style=for-the-badge" />
+  </a>
   <a href="https://github.com/sumeet1402/Herbal-plant-classifier">
     <img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github" />
   </a>
@@ -147,6 +150,9 @@ An end-to-end machine learning project exploring the complete model development 
 - Streamlit application
 
 <p align="center">
+  <a href="https://titanic-databricks-ml-pipeline-whqwha8bhpnfpwahegjm4w.streamlit.app/">
+    <img src="https://img.shields.io/badge/Try_Live_App-2E7D32?style=for-the-badge" />
+  </a>
   <a href="https://github.com/sumeet1402/Titanic-databricks-ml-pipeline">
     <img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github" />
   </a>
