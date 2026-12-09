@@ -177,6 +177,7 @@ A data analysis and fare prediction project using Uber trip data.
 
 <p align="center">
   <a href="https://github.com/sumeet1402/Uber-Trip_data_analysis">
+    <img src="https://img.shields.io/badge/Try_Live_App-2E7D32?style=for-the-badge" />
     <img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
