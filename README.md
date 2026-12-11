@@ -1,8 +1,10 @@
 # Hey, I'm Sumeet Mandhre
 
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Aspiring+AI%2FML+Engineer;Building+with+Python+%26+Machine+Learning;Exploring+Data+%2C+AI+%26+MLOps;Turning+ideas+into+real+applications" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=60&lines=Aspiring+AI%2FML+Engineer%3BBuilding+with+Python+%26+Machine+Learning%3BExploring+Generative+AI+%26+MLOps%3BTurning+ideas+into+real+applications" alt="Typing Introduction" />
 </p>
+
 
 <p align="center">
   <a href="https://github.com/sumeet1402">
